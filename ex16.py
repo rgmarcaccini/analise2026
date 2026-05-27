@@ -9,7 +9,8 @@ elif v >= 11 and v <= 20:
 else:
     print(f" o valor {v} está maior que 30 ")
     print("teste")
-    
+    print (" teste 2")
+
 
 
 
