@@ -1,0 +1,5 @@
+ano = int (input(" digite o ano de nascimento "))
+anoa = int (input(" digite o ano atual "))
+idade = (anoa - ano)
+#print( "a minha idade é ", idade)
+print(f"a minha idade é {idade} anos e naeceu em {ano}")
