@@ -5,3 +5,4 @@ elif temperatura > 18 and temperatura <=30:
     print( " agradavel")
 else:
     print( " calor")
+print("alterado por outra pessoa")
